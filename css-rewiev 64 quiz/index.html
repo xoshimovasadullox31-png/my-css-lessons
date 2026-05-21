@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+    <style>
+        h2{
+            color: green;
+        }
+    </style>
+</head>
+<body>
+    <h1 style="color: red;">hello world</h1>
+    <h2>hello world</h2>
+    <h3>hello world</h3>
+
+
+    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Porro vel itaque facilis.</p>
+    <p id="text2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Rerum aut autem culpa!</p>
+    <p class="text3">Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore est autem consectetur?</p>
+
+
+
+
+<!-- 1. css bu cascading style sheets yani kaskadlangan stillar jadvali hisoblanadi biz css orqali htmldagi elementlarga still beramiz
+
+
+2. cssda still berish usullari 3 ta hisoblanadi
+birinchisi inline usul
+ikkinchisi internal usul
+uchinchisi external usul
+
+3. selektorlar 3 ta turga bo'linadi 
+birinchisi element selektor
+ikkinchisi id selektor
+uchinchisi class selektor
+
+4. cssda commentariya ctrl / orqali olinadi va /* */ belgisi
+
+5. cssda bir elementga bir nechta usul orqali still berilganda qaysi still ustun kelishini bildiradi
+specifity 4 turga bo'linadi
+inline stil 1000 ball
+id stil 100ball
+class stil 10 ball
+element stil 1 ball
+
+
+6. Inheritance bu otadan meros olish hisoblanadi yani biz ota elementga stiil berganimmizda farzand elementga shu still ishlaydi va meros bo'ladigan stillar 
+color 
+font-size
+font-family
+
+meros bo'lmaydigan stillar 
+margin
+padding 
+width
+height
+
+7. Kombinatorlaga misol 
+
+Descendant - Bir element ichidagi boshqa elementlarni tanlaydi.
+
+Child - Faqatgina to‘g‘ridan-to‘g‘ri farzand elementlarni tanlaydi.
+
+Adjacent Sibling - Bir elementdan keyingi darhol ukasini tanlaydi.
+
+General Sibling - Barcha ukalar elementlarni tanlaydi.
+
+8. class ni biz bir necha marotaba ishlatishimmiz mumkin 
+id ni  esa bo'limni bir marotaba ishlatishimmiz mumkin 
+id ni ko'p marotaba ishlatsa bo'ladi ammo seo ga ziyon yetadi
+
+9. box model content, border, padding va margin dan tashkil topgan.
+
+10. border chegara hisoblanadi elementning chegarasini bildiradi
+    padding bu border va content orasida bo'sh joy ochadi
+    margin bu border va tashqi elment orasida bo'sh joy ochadi
+
+11. box-sizing: border-box bu websaytda elementlarga padding margin berganimmizda ekranni kattalashib ketishi oldini oladi
+
+12. margin collapsing bu margin stilining qisqartmasi hisoblanadi 
+   margin: 100px; bu elementni hamma tomoniga ishlaydi
+   margin: 50px 100px; bunda 50px tepa va pastga ishlaydi 100px o'ngga va chap tarafga ishlaydi
+   margin: 30px 40px 50px; bunda 30 px tepaga ishlaydi 40px ikki yonga ishlaydi 50 px pastga ishlaydi
+   margin 20px 30px 40px 50px; 20px tepaga,30px o'ng tarafga, 40px pastga, 50px chap tarafga ishlaydi
+
+13. margin: 50px 50px 10px 40px;
+
+14. width - elementga kenglik beradi
+    max-width - elementga maksimalniy qiymat beradi bundan katta bo'lmaydi 
+    min-width - elementga minimal kenglik beradi bundan kichraymaydi;
+
+15. display:block bu elementlarni blok holat qilib beradi yani har bir element alohida bir qatorda chiqadi 
+   display:inline elementlarni inline holat qilib beradi yani hamma element bir qatorda chiqadi ammo inlineda width height ishlamaydi
+   display:inline-block bu elementlarni inline holat qilib beradi lekin block kodlar ishlaydi yani width height margin padding qabul qiladi
+
+16. text-align: justify bu elementlarni ikki tomonga qilib beradi gorizontal tarafdan
+
+17. text-decoration bu elementlarga still berish uchun ishlatiladi yani overline tepasiga underline ostiga line-through ustiga chiziq chizib beradi
+none esa chiziqlarni yoqotib beradi
+
+18.
+pseudo-element bu elementning muayyan qismiga uslubni qo‘llash uchun ishlatiladi.
+ • ::before — Elementdan oldin kontent qo‘shadi.
+ • ::after — Elementdan keyin kontent qo‘shadi.
+
+
+pseudo class elementning holatiga qarab tanlaydi.
+ • :hover — Foydalanuvchi element ustiga kursor olib kelganda.
+ • :nth-child() — Qaysi bolani tanlashni belgilaydi.
+
+
+19. position 5 turga bo'linadi 
+    1. static
+    2. relative 
+    3. absolute
+    4. fixed
+    5. sticky
+
+20. position - fixed bu element ma'lum bir joyga qotirib qoyadi scroll qilinganda ham qimirlamaydi
+    position - sticky bu relative va fixed qiymatlarini birlashmasi hisoblanadi birinchi ma'lum bir joygacha relative ishlaydi keyin fixed xususiyati ishlaydi
+
+21. position - absolute bu ota elementga nisbatan joylashadi agar ota div yozilmasa body ni ota qilib oladi 
+    position - relative bu odatiy turgan joyiga nisbatan joylashtirish imkoniyatini beradi
+
+22.  button:hover {
+background-color: 'green';
+}
+button boslganda esa
+button:active {
+background-color: 'green';
+} -->
+
+<!-- 23. opacity bu elementni ko'rinishini bildiradi opacity: 0; ko'rinmas qiladi opacity: 1; esa to'liq ko'rsatadi;
+
+24. z-index bu qaysi element yuqorida qaysi element pastda bo'lishini bildiradi z-index faqat position xususiyatlari berilga ishlaydi z-index da qaysi element raqami bland bo'lsa shu element yuqorida joylashadi
+
+25. overflow bu matn carddan chiqib ketganda qanday xolatda bo'lishini belgilaydi
+    normal - matn carddan chiqib ketsa ham matnnlar ko'rinaveradi
+    hidden - matnni card chegarasigacha oladi qolganini kesib tashlaydi
+    scroll - matn cardga sig'sa ham si'gmasa ham scroll chiqarib beradi
+    auto - matn cardga sig'masa scroll chiqaradi sig'sa scroll chiqarmaydi
+
+
+26. visible-hidden elementni ekranda ko'rinmas qilib beradi
+
+27. orqa fonga background-image: url() orqali rasm qo'yiladi.
+
+28.
+.card{
+background-color: yellow;
+}
+
+29. linear-gradient bu bir necha xil ranglarni birlashtirib beradi.
+
+30. radial-gradient bu elementlarga bir necha xil rang beradi faqat aylanma rang beradi 
+
+
+31. rasm scroll qilinganda ham joyida qoladi.
+
+32. background-size: cover rasmni butun ekrandga sig'diradi
+
+33. filter ning turlari: blur,contrast, brightness,drop-shadow,grayscale
+
+34. Units(o'lchov birliklari) - 3 turga bo'linadi
+Aniq(px)
+Nisbiy(vh,vw,em,rem)
+Foiz(%)
+
+35. Breakpoints har xil qurilmalar uchun mo‘ljallangan standart ekran kengligi yoki balandligi nuqtalaridir. Ko‘pincha, quyidagi kengliklar responsiv dizaynda ishlatiladi:
+
+Katta ekranlar (Desktops): 1200px va undan katta.
+Laptop ekranlari: 992px dan 1200px gacha.
+Planshet ekranlari (Tablets): 768px dan 991px gacha.
+Mobil ekranlar: 480px dan 767px gacha.
+Kichik mobil ekranlar: 480px va undan kichik.
+
+36. media bizga kompyuterda yaratilgan web-sahifani boshqa qurilmalarga telefon planshet va katta ekranlarga moslashtirish uchun kerak
+
+37. line-height - bu matnlar orasidagi qatorlarni balandligini bildiradi
+
+38. font-weight - bu matnni qalinligini boshqaradi 100 eng kichik 900 eng katta qiymat hisoblanadi
+
+39.border-radius bu elementlarni qirralarini yumaloq qilib beradi 
+
+40. font-family bu matnni shriftini,shaklini o'zgartirish uchun ishlatiladi font-family 2 turga bo'linadi local font va google font
+
+41. transform: translate(50px, 10px); bu elementni 50px chapdan o'ngga 10px tepadan pastga suradi
+
+42. transform bu elementni websiteda joylashtirish uchun kerak bo'ladi transform turlari tranlate scale rotate skew
+
+43. transtion bu elementni bir holatdan ikkinchi holatga silliq o'tkazib beradi
+
+44. @keyframes bu elementlarga animation yozish uchun kerak bo'ladi keyframes ikki turda yozishimmiz mumkin 
+birinchisi from, to usuli orqali
+ikkinchisi foiz yozish orqali
+
+45. animation duration bu animatsiya qancha vaqt davom etishi kerakligini bildiradi
+
+46. animation-delay bu animatsiya qanchadan keyin ishga tushishi bildiradi yani animatsiyani kechiktiradi
+
+47. animation-itaretion-count: infinity
+
+48. animation play state bu animatsiya to'xtatishi yoki boshlanishini boshqaradi
+
+49. flex bu element elementlarni ustun yoki qator bo'yicha joylashtirib beradi 
+    grid bu elementlarni ikki o'q bo'yicha yani ustun va qator bo'yicha joylashtirib beradi
+    flex bir o'q bo'yicha joylashtiradi grid ikki o'q bo'yicha joylashtiradi
+
+50 flex-direction bu elementlarni yo'nalishini belgilaydi
+   row - ustun qilib beradi 
+   column - qator qilib beradi
+   row-reverse - ustun qilib beradi faqat teskari tarfadan yani o'ngdan chapga qilib beradi
+   column-reverse - qator qilib beradi faqat patsdan boshlaydi
+
+51. justify-content: space-between; - elemntlarni gorizontal tarafadan birinchi elementni  chapga oxirgi elementni o'ngga qilib beradi oradagi elementlarni orasini bir xilda ochib beradi
+
+52. flex-wrap elementlarni ekranga sig'maganda qanday holatda bo'lishi belgilaydi 
+    no-wrap elementni ekranga to'liq sig'diradi
+    wrap - element agar bir qatorga sig'masa keyingi qatorga tushirib yuboradi
+    wrap-reverse - element sig'masa keyingi qatorga tushirib yuboradi bu faqat teskari pastdan boshlanadi -->
+
+<!-- 53. flex-flow bu flex-direction va flew-wrap stillarini birlashmasi hisoblanadi birinchi qiymat flex-directionni ifodalaydi ikkinchi qiymat flex-wrapni ifodalaydi
+
+54. order - bu elementni tartibini belgilaydi qiymat qancha past bo'lsa shu element oldinda chiqadi
+
+55. flex-grow bu elementlarni qaysi  biri bo'sh joyni egallashini bildiradi qiymat qancha katta bo'lsa shu element ko'proq joy egallaydi
+
+56. flex-shrink bu ekran torayganda qaysi element birinchi kichrayishini belgilaydi qiymat qancha katta bo'lsa shu birinchi kichrayadi
+
+57. align-self bu flexboxdagi bitta elementni vertikal yo'nalishda joylashtiradi faqat bitta elementni align-items esa hamma elementni vertikal yo'nalishda joylashtiradi
+
+58. grid-template-column - bu display grid xossaasi hisoblanadi va bu xossa nechta ustun va ustunlarni width ni ifodalaydi
+     grid-template-row - bu display grid xossaasi hisoblanadi va bu qatorlarni height ni ifodalaydi
+
+59. grid-column bu element nechta ustunni egallashini bildiradi
+    grid-row bu element nechta qatorni egallashi kerakligini bildiradi 
+
+60. git bu versiya nazorati hisoblanadi va kodni boshqaradi git buyruqlarini yozishimmiz mumkin
+    github bu kodni internetda saqlaydigan website hisoblanadi kodni jamoa bilan ishlash imkoniyati beradi
+
+61. git init bu faylda git buyruqlarini bajarishni boshlaydi va kompyuterda yangi repository ochib beradi
+
+62. git add . bu buyruq kompyuterdagi hamma fayllarni githubga yo'naltiradi
+
+63. git push bu buyruq kompyuterdagi fayllarni hammasini githubga joylashtiradi 
+    git pull githubdagi o'zgarishlarni local kompyuterga olish imkoniyatini beradi
+
+64. git merge branchlarni birlashtirib beradi boshqa branchdagi malumotlarni olishda ishlatiladi -->
+
+</body>
+</html>

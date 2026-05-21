@@ -1,0 +1,77 @@
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+.text1{
+    color: green;
+    background-color: blue;
+    font-family: sans-serif;
+}
+
+#text2{
+
+    color: red;
+    background-color: aqua;
+    font-family: Impact, Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif   ;
+}
+
+.text3{
+    color: black;
+    background-color: blueviolet;
+    font-family: sans-serif;
+}
+
+#text3{
+color: white;
+background-color: brown;
+font-family: sans-serif;
+}
+
+.text4{
+color: aquamarine;
+background-color: azure;
+font-family: sans-serif;
+}
+
+#text4{
+color: blanchedalmond;
+background-color: chocolate;
+font-family: sans-serif;
+}
+
+}
+
+
+.card{
+    display: flex;
+
+    /* padding-top: 40px;
+    padding-left: 40px;
+    padding-right: 40px;
+    padding-bottom: 50px;
+    padding-left: 200px;
+    margin-left: 200px; */
+    background-color: red;
+}
+
+
+.item{
+    width: 200px;
+    height: 200px;
+    background-color:aqua ;
+    border: 2px solid black;
+    /* margin-left:200px; */
+padding-left: 200px;
+}
+
+
+
+
+
+
+
+
+
+
+

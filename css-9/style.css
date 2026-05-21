@@ -1,0 +1,41 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+img{
+    /* border: 3px dashed black; */
+    border-radius: 60px;
+    margin: 50px;
+    /* filter:grayscale(0%);
+    filter: grayscale(50%);
+    filter: grayscale(100%); */
+    filter: blur(1px);
+    filter: brightness(50%);
+    filter: brightness(200%);
+    filter: contrast(200%);
+    filter: drop-shadow(5px 5px 10px rgba(0,0,0,0.5));
+}
+
+
+.container{
+    width: 100%;
+    height: 100vh;
+    background-color: green;
+    background: linear-gradient(red,green,yellow);
+    background: linear-gradient(to top,red,green,yellow);
+    background: linear-gradient(to right,red,green,yellow);
+    background: linear-gradient(to left red,blue);
+    background: linear-gradient(75deg, red,green,black,aqua);
+}
+
+
+
+
+
+
+
+
+
+
+

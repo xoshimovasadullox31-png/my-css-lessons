@@ -1,0 +1,61 @@
+*{
+padding: 0;
+margin: 0;
+box-sizing: border-box;
+}
+
+html{
+    font-size: 30px;
+}
+
+.card{
+    width: 200px;
+    height: 200px;
+    background-color: green;
+}
+
+.box p{
+    font-size: 20px;
+}
+
+.item1 p{
+    font-size: 2em;
+}
+
+.item2 {
+font-size: 2em;
+}
+
+.box2{
+    font-size: 2rem;
+}
+
+.item3{
+    font-size: 2rem;
+}
+
+.item4{
+    font-size: 2rem;
+}
+
+.container{
+    width: 50vw;
+    height: 100vh;
+    background-color: green;
+}
+
+.main-container{
+    width: 400px;
+    height: 400px;
+    background-color: blue;
+}
+
+.content{
+    width: 90%;
+    height: 70%;
+    background-color: red;
+}
+
+
+
+

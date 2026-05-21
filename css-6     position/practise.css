@@ -1,0 +1,50 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* .card1{
+    width: 200px;
+    height: 200px;
+    background-color: green;
+    position: static;
+    top: 200px;
+}
+
+.card2{
+    width: 200px;
+    height: 200px;
+    background-color: green;
+    position: relative;
+    top: 200px;
+    left: 200px;
+    right: 200px;
+    border: 5px solid black;
+} */
+
+.card3{
+    width: 500px;
+    height: 500px;
+    background-color: green;
+    position: relative;
+    left: 100px;
+}
+
+.box1{
+    width: 200px;
+    height: 200px;
+    background-color: blue;
+    position: absolute;
+    /* left: 200px; */
+    right: 100px;
+    bottom: 50px;
+}
+
+
+
+
+
+
+
+
